@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+price_tracker.db
+*.db
+.DS_Store
+*.desktop
+.env

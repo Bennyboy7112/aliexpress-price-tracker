@@ -1,0 +1,7 @@
+streamlit
+playwright
+beautifulsoup4
+matplotlib
+pillow
+pandas
+openai
